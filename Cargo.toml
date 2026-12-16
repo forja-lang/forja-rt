@@ -17,6 +17,3 @@ forja = { path = "../../compiler/forja" }
 
 [features]
 default = []
-# `forja-rt-gui`: habilita el payload de fuente GUI en `forja::selfrun`.
-# (Antes activaba `forja-gui-rt` como dependencia suelta, que `main.rs` nunca usaba.)
-gui = ["forja/gui"]
