@@ -13,6 +13,9 @@ categories = ["compilers", "development-tools"]
 
 [dependencies]
 forja = { path = "../../compiler/forja" }
+forja-gui-rt = { path = "../gui-rt", optional = true, default-features = false }
 
 [features]
 default = []
+# Binario único para apps std/ui (mismo motor que `forja-rt-gui`).
+gui = ["dep:forja-gui-rt"]
