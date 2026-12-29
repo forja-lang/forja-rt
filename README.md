@@ -53,7 +53,7 @@ cargo test -p forja-rt --features gui --locked
 
 ## Estado
 
-Versión `0.14.2`; es un artefacto de distribución del repo
+Versión `0.15.1`; es un artefacto de distribución del repo
 [forja-lang/forja](https://github.com/forja-lang/forja).
 
 ## Licencia
